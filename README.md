@@ -1,0 +1,7 @@
+This project implements a machine learning workflow to predict the presence of heart disease using the K-Nearest Neighbors (KNN) algorithm. The dataset is loaded from a CSV file and split into training and testing subsets while maintaining class balance through stratification. A baseline KNN model is first trained without any feature scaling to provide a reference point for performance evaluation.
+
+To improve model performance, feature scaling is applied using standardization so that all input variables contribute equally to distance calculations, which is critical for KNN. The model is then trained multiple times using different values of k (number of neighbors), ranging from 1 to 20. For each value of k, accuracy is calculated on the test set, allowing for systematic comparison and identification of the optimal number of neighbors.
+
+The best-performing k value is selected based on the highest test accuracy, and a final optimized KNN model is trained using this parameter. The final model demonstrates improved accuracy compared to the baseline, highlighting the importance of both scaling and hyperparameter tuning in distance-based algorithms.
+
+To aid in analysis and interpretability, the project includes a visualization that plots accuracy against different values of k. This graph provides a clear view of how model performance changes with varying neighbor counts, making it easier to understand the trade-offs involved and justify the chosen configuration.
